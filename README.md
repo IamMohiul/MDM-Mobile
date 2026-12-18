@@ -8,7 +8,7 @@ It is the mobile companion of the MDM desktop download manager.
   with the same cookies, user agent and referer. That's why it also works on sites that refuse
   links coming from Chrome.
 
-**[⬇ Download the latest APK](https://github.com/IamMohiul/MDM-Mobile/releases/latest)** · Android 10 or newer · about 2.6 MB · no ads, no trackers
+**[⬇ Download the latest APK](https://github.com/IamMohiul/MDM-Mobile/releases/latest)** · Android 10 or newer · about 2.6 MB · no ads, no trackers · open source ([MIT](LICENSE))
 
 বাংলায় পড়ুন: [README.bn.md](README.bn.md)
 
@@ -146,3 +146,10 @@ cd MDM-Mobile
 MDM has no ads, analytics or accounts.
 - **Your files and links:** MDM only connects to the links you give it and the pages you open.
 - **One extra connection:** it downloads the ad-block list from GitHub, once a week.
+
+## Contributing
+Bug reports, ideas and pull requests are welcome. Please open an [issue](https://github.com/IamMohiul/MDM-Mobile/issues) first for bigger changes.
+
+## License
+MDM Mobile is open source under the [MIT License](LICENSE).
+You can use, copy, modify and share it freely, including in your own projects; just keep the copyright notice.
